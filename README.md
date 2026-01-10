@@ -155,4 +155,62 @@ This tool is provided for educational and entertainment purposes. Use it respons
 
 ---
 
+## 📋 Interactive Menu System (NEW!)
+
+The latest version includes an **interactive menu system** to easily manage your comments and code snippets!
+
+### Menu Options:
+
+1. **Add a Comment** - Add custom comments to the library
+2. **Add a Code Snippet** - Add custom code snippets to the library
+3. **View All Items** - View all configured comments and snippets
+4. **Remove an Item** - Remove items from your custom list
+5. **Start Automation** - Begin the automatic typing automation
+6. **Exit** - Exit the program
+
+### Features:
+
+✅ **User-Friendly Interface** - Simple number-based menu navigation
+✅ **Persistent Storage** - All your custom items are saved to `snippets_config.json`
+✅ **Separate Management** - Comments (with # prefix) and snippets are managed separately
+✅ **Input Validation** - Prevents empty entries and invalid inputs
+✅ **Easy Customization** - No need to edit source code directly!
+
+### Example Usage:
+
+```bash
+python3 main.py
+
+============================================================
+       AUTO CODE COMMENTER - MENU
+============================================================
+1. Add a Comment
+2. Add a Code Snippet
+3. View All Items
+4. Remove an Item
+5. Start Automation
+6. Exit
+============================================================
+```
+
+### Configuration File:
+
+Your custom comments and snippets are automatically saved in `snippets_config.json`:
+
+```json
+{
+  "comments": [
+    "# This is my custom comment",
+    "# Another custom comment"
+  ],
+  "snippets": [
+    "def my_function():",
+    "    return 42"
+  ],
+  "last_updated": "2025-01-10 16:30:45.123456"
+}
+```
+
+---
+
 **Enjoy the chaos!** 🎉
